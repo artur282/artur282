@@ -136,7 +136,7 @@ Cada proyecto se puede evaluar en minutos, sin instalar nada más que sus depend
 
 ## 📬 ¿Hablamos?
 
-Abierto a oportunidades de **backend / backend-AI** en remoto para la UE. Español nativo, inglés intermedio, alemán en progreso.
+Abierto a oportunidades de **backend / backend-AI**. Español nativo, inglés intermedio, alemán en progreso.
 
 <div align="center">
 
