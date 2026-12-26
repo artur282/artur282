@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 <!-- Perfil de GitHub — Luis Cruz (@artur282)                          -->
-<!-- Actualizado 2026-10-17: nueva generación de proyectos             -->
-<!-- (Caliber + Continuum) tras revisión de encaje con el mercado.     -->
+<!-- Actualizado 2026-12-26: cuatro proyectos publicados y portafolio   -->
+<!-- interactivo en producción (Fin, Aurea Studio, Áurea, OxideZap).   -->
 <!-- Todos los logos verificados contra la lista oficial de Simple Icons -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
@@ -10,7 +10,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Backend+Engineer+%7C+FastAPI+%2B+Rust+Axum;Durable+execution+%7C+RAG+evaluation;PostgreSQL+%7C+multi-tenant+%7C+Docker;Espa%C3%B1a+%7C+febrero+2027" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Backend+Engineer+%7C+Python+%2B+Rust;Local-first+sync+%7C+MCP+%2B+optional+AI;Desktop+%26+Android+%7C+Rust+%2B+Kotlin;Four+shipped+projects+%7C+tagged+releases" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -22,7 +22,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/luis-c-47a498220)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luisarturocruz57@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Roadmap_2026-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/artur282/Portafolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-artur282.github.io%2FPortafolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://artur282.github.io/Portafolio/)
 
 </div>
 
@@ -30,21 +30,25 @@
 
 ## 🧑‍💻 Sobre mí
 
-Ingeniero backend. Construyo APIs y sistemas de datos con **Python** (FastAPI, SQLAlchemy, PostgreSQL) y servicios de bajo nivel con **Rust** (Axum, Tokio).
+Ingeniero backend. Construyo APIs y sistemas de datos con **Python** (FastAPI, SQLAlchemy, PostgreSQL) y herramientas nativas con **Rust** (GPUI, egui, Tauri) y **Kotlin/Android** (Jetpack Compose).
 
-Me interesa la parte difícil: aislamiento multi-tenant, consistencia de datos, rendimiento medido y código que otra persona pueda leer sin preguntarme nada. Trabajo con **documentación antes que con prisa** — cada proyecto que publico incluye sus decisiones escritas, sus números reales y una sección honesta de limitaciones.
+Me interesa la parte difícil: consistencia de datos, comportamiento local-first, rendimiento medido y código que otra persona pueda leer sin preguntarme nada. Diseño antes de codificar, CI desde el primer commit y evidencia antes que adjetivos.
 
-> Si no está medido, no está terminado.
+> Si no puedo reproducir una falla, no puedo prometer que esté corregida.
 
-## 🚧 En qué estoy trabajando
+## 🚀 Proyectos publicados
 
-Dos sistemas backend que construyo desde cero y despliego con `docker compose up`. Ambos arrancan con datos precargados, así que se pueden probar en un minuto. El roadmap, las decisiones y los estándares viven en el hub **[Portafolio](https://github.com/artur282/Portafolio)**.
+Cuatro proyectos con releases etiquetadas, CI en verde y limitaciones documentadas. El portafolio interactivo —**[dossier técnico en ES/EN/DE](https://artur282.github.io/Portafolio/)**— reúne arquitectura, demos y notas técnicas de cada uno.
 
-**[Caliber](https://github.com/artur282/Portafolio)** — laboratorio de calidad para búsqueda y RAG, en **Python**. Cargás un corpus y un set de preguntas de oro, corrés experimentos comparables (texto vs vectorial vs híbrido, chunking, embeddings) y publicás métricas reproducibles: **recall@k, MRR, nDCG**. Todo se ve en una consola de evidencia con visita guiada de 60 segundos. Es la diferencia entre construir un RAG y saber si funciona.
+**[Fin](https://github.com/artur282/fin)** · `v0.8.0` — Ecosistema de finanzas personales autoalojado y local-first. API **FastAPI + PostgreSQL**, PWA en React, escritorio en Tauri 2, Android nativo en Kotlin/Compose con SQLCipher, CLI y proxy MCP. Sincronización con change log autoritativo, outbox idempotente y conflictos explícitos; IA opcional con claves cifradas y límites de costo. Se levanta en una VPS con Docker Compose.
 
-**[Continuum](https://github.com/artur282/Portafolio)** — motor de ejecución durable escrito en **Rust**. Workflows declarativos que sobreviven caídas: journal event-sourced, reintentos, timers, señales y **efectos exactly-once verificados con tests de crash-injection en CI**. Incluye **benchmarks publicados** (workflows/s, p99 de scheduling, tiempo de recuperación) y un **botón CAOS** que mata un worker en vivo y demuestra la recuperación sin duplicar efectos.
+**[Aurea Studio](https://github.com/artur282/aurea-studio)** · `v1.16.0` — Taller de audiolibros en escritorio escrito en **Rust** (egui/eframe). Importa EPUB y PDF con OCR opcional, sintetiza con voces locales Piper, exporta bundle, M4B o MP3 para Áurea y comparte el mismo pipeline entre CLI, UI y servidor MCP en Linux, macOS y Windows. **182 tests.**
 
-Ambos están **en construcción** — el código se publica de forma incremental, tarea a tarea, con CI verde desde el primer commit. Prefiero decirlo a enseñar un repo vacío.
+**[Áurea](https://github.com/artur282/aurea)** · `v1.5.5` — App Android nativa en **Kotlin + Jetpack Compose** que convierte EPUB y PDF en audiolibros **100 % offline** con voces Piper/sherpa-onnx en el dispositivo: read-along por frase, biblioteca Room, exportación M4B y **15,97 MB/h** medidos en Ogg/Opus. **947 tests JVM.**
+
+**[OxideZap](https://github.com/artur282/oxidezap)** · `v1.2.4` — Cliente nativo de WhatsApp Web para Linux y Windows en **Rust + GPUI** (WebKitGTK / WebView2), sin Electron ni Chromium embebido: cuentas aisladas, bandeja, notificaciones, bloqueo, paleta de comandos, modo bajo consumo y actualizaciones firmadas.
+
+También publico utilidades más pequeñas: [Antivirus](https://github.com/artur282/Antivirus) (Rust + Tauri), [Docker Deck](https://github.com/artur282/docker-deck) (egui), [ASCII Forge](https://github.com/artur282/ascii-forge) (CLI en Rust) y [PortSlayer](https://github.com/artur282/PortSlayer).
 
 ## 🛠️ Stack
 
@@ -57,9 +61,22 @@ Ambos están **en construcción** — el código se publica de forma incremental
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>🦀 Rust & nativo</b></summary>
+<br/>
+
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Axum](https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white)
+![GPUI](https://img.shields.io/badge/GPUI-000000?style=for-the-badge)
+![egui](https://img.shields.io/badge/egui-000000?style=for-the-badge)
+![Tauri 2](https://img.shields.io/badge/Tauri_2-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
+![WebKitGTK](https://img.shields.io/badge/WebKitGTK-222222?style=for-the-badge)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
 </details>
 
@@ -69,8 +86,10 @@ Ambos están **en construcción** — el código se publica de forma incremental
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-1C3C3C?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 </details>
@@ -80,45 +99,44 @@ Ambos están **en construcción** — el código se publica de forma incremental
 <br/>
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 </details>
 
 <br/>
 
-También he trabajado con gRPC, Kafka, Elasticsearch, RabbitMQ y CI/CD en entornos de producción.
+También he trabajado con gRPC, Kafka, Elasticsearch, RabbitMQ, Odoo y CI/CD en entornos de producción.
 
 ## 🧭 Cómo trabajo
 
 - **Diseño antes de codificar** — esquema, contratos y trade-offs escritos antes de la primera línea.
-- **TDD donde duele** — propiedad e integración (Testcontainers) en lo crítico, no por cumplir un porcentaje.
+- **Pruebas donde duele** — integración contra servicios reales (PostgreSQL real, no SQLite), migraciones y recuperación ante caídas; cada número sale de un comando reproducible.
 - **CI desde el primer commit** — lint, tests y build en cada push. Sin badge verde, no hay merge.
-- **Métricas o no existe** — p95, throughput, recall@k, tiempo de recuperación, cobertura. Números medidos, no adjetivos.
-- **Documentación en español** — cada épica deja su explicación: qué se construyó, por qué así y cómo verificarlo.
+- **Evidencia antes que adjetivos** — versiones, tests y comandos reproducibles en cada README; nada de métricas inventadas.
+- **Limitaciones declaradas** — cada README dice qué no hace todavía. Un proyecto que no declara sus límites suele esconder algo.
 
 ## 📖 Escribo sobre lo que construyo
 
-Un post técnico por proyecto, en dev.to, cuando cada sistema cierre su última épica. No son tutoriales de "hola mundo": son el relato de las decisiones que costaron algo — por qué un journal event-sourced en lugar de snapshots en memoria, cómo se verifica exactly-once con crash-injection, y qué recall gana entre texto, vectorial e híbrido al medirlo.
+Cinco notas técnicas en el portafolio, tres con laboratorios interactivos: sincronización autoritativa (outbox, idempotencia y conflictos), búsqueda híbrida para RAG, audiolibros offline, el pipeline de Aurea Studio y el shell nativo de OxideZap. No son tutoriales de "hola mundo": son el relato de las decisiones que costaron algo.
+
+→ **[Notas técnicas](https://artur282.github.io/Portafolio/#p2-blog)**
 
 ## 🔍 Cómo revisar mi trabajo
 
-Cada proyecto sigue el mismo contrato, para que puedas evaluarlo en minutos sin instalar nada más que Docker:
+Cada proyecto se puede evaluar en minutos, sin instalar nada más que sus dependencias:
 
-1. **`docker compose up`** — arranca con datos de demo ya cargados. Nunca una pantalla vacía.
+1. **Releases instalables** — Fin (AppImage, instalador Windows, APK), Aurea Studio (AppImage, `.deb`, DMG para macOS, instalador Windows), Áurea (APK) y OxideZap (Flatpak, AppImage y Windows), con `SHA256SUMS` y firmas cuando aplica.
 2. **Ruta de revisión en el README** — qué archivo leer primero y dónde está la decisión difícil, en lugar de dejarte adivinar entre 200 ficheros.
-3. **`make test`** — la suite completa con sus números de cobertura, y el CI verde enlazado.
-4. **`docs/decisions/`** — los ADRs: contexto, decisión, alternativas descartadas y consecuencias.
-
-Y una sección de **limitaciones** en cada README. Un proyecto que no declara lo que no hace suele esconder algo.
-
+3. **Suite reproducible** — Fin: `make db-up`, `make install`, `make web-install`, `make check`; Aurea Studio: `cargo test --workspace`; y el CI en verde enlazado en cada repo.
+4. **ADRs** — decisiones, alternativas descartadas y consecuencias en `docs/decisions/` donde el proyecto los mantiene, más una sección de **limitaciones** en cada README.
 
 ## 📬 ¿Hablamos?
 
-Abierto a oportunidades de **backend / backend-AI** en remoto para la UE. Español nativo, inglés profesional, alemán en progreso.
+Abierto a oportunidades de **backend / backend-AI** en remoto para la UE. Español nativo, inglés intermedio, alemán en progreso.
 
 <div align="center">
 
